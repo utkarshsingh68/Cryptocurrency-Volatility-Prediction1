@@ -1,0 +1,87 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints/
+
+Data files (can be large)
+data/*.csv
+data/*.json
+data/*.txt
+!data/.gitkeep
+
+Model files (can be large)
+models/*.pkl
+models/*.h5
+models/*.joblib
+models/*.pt
+models/*.pth
+!models/.gitkeep
+
+# Results and visualizations
+# results/*.png
+# results/*.jpg
+# results/*.jpeg
+# results/*.csv
+# results/*.html
+# !results/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
+
+# Environment variables
+.env
+.env.local
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# TensorFlow/Keras
+*.h5
+*.hdf5
+
+# Temporary files
+tmp/
+temp/
+*.tmp
